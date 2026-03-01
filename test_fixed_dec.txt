@@ -1,0 +1,2 @@
+Hello World! This is a test of Blowfish encryption.
+Bruce Schneier's algorithm works great!
